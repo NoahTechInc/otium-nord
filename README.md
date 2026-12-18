@@ -21,3 +21,7 @@ With the appearance on Auto, Otium follows your Mac between the dark side and th
 ## Credits
 
 The Nord palette is by Sven Greb and Arctic Ice Studio, under the MIT license.
+
+## License
+
+The plugin is under Apache 2.0: see [LICENSE](LICENSE).
